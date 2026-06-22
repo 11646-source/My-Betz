@@ -1,0 +1,6 @@
+{
+  "name": "BETZ",
+  "description": "Home of Friendly Challenges. Challenge your friends to custom wagers, track progress, trash talk in real-time, and declare winners in a sleek slate-and-gold social interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
